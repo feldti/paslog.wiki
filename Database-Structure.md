@@ -130,14 +130,14 @@ Die LOG-Meldungen werden in einer partitionierten Tabelle in PostgreSQL abgelegt
   </tr>
 
   <tr>
-    <td>mskSubTopic</td>
+    <td>msgSubTopic</td>
     <td>text</td>
     <td>true</td>
     <td>Feld, um die Meldung zu strukturieren</td>
   </tr>
 
   <tr>
-    <td>mskIntVal</td>
+    <td>msgIntVal</td>
     <td>integer</td>
     <td>true</td>
     <td>Explizites Feld um einen Code zu hinterlegen</td>
